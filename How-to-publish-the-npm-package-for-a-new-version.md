@@ -1,6 +1,6 @@
 Please note: there is no need to change the version in the package.json file
 
-### **1. Create a pull request for your changes**
+## **1. Create a pull request for your changes**
 We use [Release Please](https://github.com/marketplace/actions/release-please-action) for release management, so all the pull request needs to follow the [naming convention](https://www.conventionalcommits.org/en/v1.0.0/#specification). For example: "fix: #8 fix landing page style".
 
 ## **2. Create a Release**
