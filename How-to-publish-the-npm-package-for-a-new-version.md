@@ -11,4 +11,4 @@ Once you merged your pull request to main in step 1, release please will automat
 
 ## **3. Trigger the Publish to npm Registry Github Action**
 
-Once the release please pipeline run finished, and a new release tag is created. Go to the GitHub action "Publish to npm Registry", trigger the action from the latest tag, it will automatically publish the npm package for the latest version.
+Once the release please pipeline run finished, and a new release tag is created. Go to the GitHub action "Publish to npm Registry", trigger the action from the latest tag (this action only works with GitHub version tag), it will automatically publish the npm package for the latest version.
