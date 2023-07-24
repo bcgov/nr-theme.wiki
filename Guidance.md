@@ -2,8 +2,8 @@
 
 When we want to add component style changes or make component style changes
 - Make sure we only make necessary changes
-> For Carbon, check the basic component style in the design system, and confirm with the service designer in your team, what's the difference between the one in the design system and the default Carbon style
-> For PrimeVue, compare the difference between the style in the design system and the default primevue style, make changes as needs
+  - For Carbon, check the basic component style in the design system, and confirm with the service designer in your team, what's the difference between the one in the design system and the default Carbon style
+  - For PrimeVue, compare the difference between the style in the design system and the default primevue style, make changes as needs
 - For any custom styles that only related to your project, do custom style change in your application
 - Use responsive unit "rem" instead of "px"
 
@@ -22,7 +22,7 @@ When we want to add component style changes or make component style changes
 ## How to test the npm package locally
 - Clone this repository locally
 - Check out to the feature branch you want to test
-- In your own project, make sure to remove the existing @bcgov-nr/nr-fsa-theme package, and then do a local install from where your nr-fsa-theme repo is located, for example "npm install /Documents/nr-fsa-theme"
+- In your own project, make sure to remove the existing @bcgov-nr/nr-fsa-theme package, and then do a local install from where your nr-fsa-theme repo is located, for example `npm install /Documents/nr-fsa-theme`
 
 
 
