@@ -1,7 +1,7 @@
 ### ✅ Carbon Component Style Updates Checklist
 
 #### Button
-- [ ] Border-radius: `4px` on all corners
+- [] Border-radius: `4px` on all corners
 
 #### Checkbox
 - [ ] Focus state border-radius: `4px` on all corners  
